@@ -1,1 +1,1 @@
-My first project using HTML
+My first project to practice HTML and CSS.

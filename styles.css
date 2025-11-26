@@ -1,0 +1,21 @@
+*{
+    box-sizing: border-box;
+}
+
+#title {
+    text-align: center;
+    font-family: Cambria, Cochin, 'Times New Roman', 'serif';
+    font-size: 50px;
+}
+
+.part{
+    font-family: Cambria, Cochin, 'Times New Roman', 'serif';
+    font-size: 25px;
+}
+
+.list{
+    outline: 6px solid brown;
+    padding: 50px;
+    border: 20px;
+    margin: 50px;
+}
